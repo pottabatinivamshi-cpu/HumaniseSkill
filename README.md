@@ -7,8 +7,8 @@
 ## Start in a minute
 
 1. Download [human.skill](human.skill).
-2. In a client that supports importing `.skill` packages, import the file. For Codex, see [Setup](SETUP.md).
-3. In a client that recognizes the skill's trigger, type `/human` followed by your draft. If the client has a skill picker, select `human` there instead.
+2. Pick your app in the [step-by-step setup index](SETUP.md). Import the bundle or copy the extracted skill folder, depending on the client.
+3. Use your client's skill picker or ask for `human` by name. On other apps, use the [copy-and-paste prompt](docs/setup/prompt-only.md).
 
 > /human Rewrite this email in my usual tone. Keep the Tuesday deadline and the request for feedback.
 
