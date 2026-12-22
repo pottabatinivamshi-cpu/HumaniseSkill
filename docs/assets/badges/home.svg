@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="28" viewBox="0 0 134 28" role="img" aria-label="HOME: README">
+  <rect width="59" height="28" fill="#29261f"/>
+  <rect x="59" width="75" height="28" fill="#f7f2ea"/>
+  <g font-family="Verdana, DejaVu Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="1.25" text-anchor="middle">
+    <text x="29.5" y="18" fill="#ffffff">HOME</text>
+    <text x="96.5" y="18" fill="#242019">README</text>
+  </g>
+</svg>

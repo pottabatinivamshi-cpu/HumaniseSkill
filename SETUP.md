@@ -1,22 +1,22 @@
 # Set up HumaniseSkill
 
-[README](README.md) · [Writing examples](EXAMPLES.md) · [Download `human.skill`](human.skill)
+[![Download human.skill](docs/assets/badges/download.svg)](human.skill) [![Home: README](docs/assets/badges/home.svg)](README.md) [![Examples: Before and after](docs/assets/badges/examples.svg)](EXAMPLES.md)
 
 Choose the guide for the **app you use**, not the model behind it. No API key or background service is required.
 
 | Client | Setup |
 | --- | --- |
-| ChatGPT | [Step-by-step guide](docs/setup/chatgpt.md) |
-| OpenAI Codex | [Step-by-step guide](docs/setup/codex.md) |
-| Claude chat and Cowork | [Step-by-step guide](docs/setup/claude.md) |
-| Claude Code | [Step-by-step guide](docs/setup/claude-code.md) |
-| GitHub Copilot in VS Code | [Step-by-step guide](docs/setup/copilot.md) |
-| Gemini CLI | [Step-by-step guide](docs/setup/gemini-cli.md) |
-| Grok Build and Cursor | [Step-by-step guide](docs/setup/grok-build.md) |
-| Devin Local and legacy Windsurf | [Step-by-step guide](docs/setup/devin-local.md) |
-| OpenCode | [Step-by-step guide](docs/setup/opencode.md) |
-| Cline | [Step-by-step guide](docs/setup/cline.md) |
-| Any chat: copy-and-paste setup | [Step-by-step guide](docs/setup/prompt-only.md) |
+| ChatGPT | [![Open ChatGPT guide](docs/assets/badges/open-guide.svg)](docs/setup/chatgpt.md) |
+| OpenAI Codex | [![Open OpenAI Codex guide](docs/assets/badges/open-guide.svg)](docs/setup/codex.md) |
+| Claude chat and Cowork | [![Open Claude chat and Cowork guide](docs/assets/badges/open-guide.svg)](docs/setup/claude.md) |
+| Claude Code | [![Open Claude Code guide](docs/assets/badges/open-guide.svg)](docs/setup/claude-code.md) |
+| GitHub Copilot in VS Code | [![Open GitHub Copilot in VS Code guide](docs/assets/badges/open-guide.svg)](docs/setup/copilot.md) |
+| Gemini CLI | [![Open Gemini CLI guide](docs/assets/badges/open-guide.svg)](docs/setup/gemini-cli.md) |
+| Grok Build and Cursor | [![Open Grok Build and Cursor guide](docs/assets/badges/open-guide.svg)](docs/setup/grok-build.md) |
+| Devin Local and legacy Windsurf | [![Open Devin Local and legacy Windsurf guide](docs/assets/badges/open-guide.svg)](docs/setup/devin-local.md) |
+| OpenCode | [![Open OpenCode guide](docs/assets/badges/open-guide.svg)](docs/setup/opencode.md) |
+| Cline | [![Open Cline guide](docs/assets/badges/open-guide.svg)](docs/setup/cline.md) |
+| Any chat: copy-and-paste setup | [![Open Any chat: copy-and-paste setup guide](docs/assets/badges/open-guide.svg)](docs/setup/prompt-only.md) |
 
 ## Extract the bundle
 

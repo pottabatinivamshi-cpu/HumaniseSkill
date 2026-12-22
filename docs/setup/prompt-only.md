@@ -1,6 +1,6 @@
 # Any chat: copy-and-paste setup
 
-[Setup index](../../SETUP.md) · [Writing examples](../../EXAMPLES.md)
+[![Setup: All apps](../assets/badges/all-apps.svg)](../../SETUP.md) [![Examples: Before and after](../assets/badges/examples.svg)](../../EXAMPLES.md)
 
 Use this if the client has no skill uploader, or if you want a one-off edit. It applies the same basic writing approach without registering a native skill.
 

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="145" height="28" viewBox="0 0 145 28" role="img" aria-label="SETUP: ALL APPS">
+  <rect width="65" height="28" fill="#29261f"/>
+  <rect x="65" width="80" height="28" fill="#f7f2ea"/>
+  <g font-family="Verdana, DejaVu Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="1.25" text-anchor="middle">
+    <text x="32.5" y="18" fill="#ffffff">SETUP</text>
+    <text x="105" y="18" fill="#242019">ALL APPS</text>
+  </g>
+</svg>

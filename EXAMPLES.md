@@ -1,6 +1,6 @@
 # Examples
 
-[Back to the README](README.md) · [Setup](SETUP.md)
+[![Home: README](docs/assets/badges/home.svg)](README.md) [![Setup: Choose your app](docs/assets/badges/choose-app.svg)](SETUP.md)
 
 These are illustrative prompts and revisions, not transcripts of a live test. In Codex, select the skill or use `$human` in place of the `/human` cue shown below.
 

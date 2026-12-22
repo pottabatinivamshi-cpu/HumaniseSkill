@@ -1,6 +1,6 @@
 # GitHub Copilot in VS Code
 
-[Setup index](../../SETUP.md) · [Writing examples](../../EXAMPLES.md)
+[![Setup: All apps](../assets/badges/all-apps.svg)](../../SETUP.md) [![Examples: Before and after](../assets/badges/examples.svg)](../../EXAMPLES.md)
 
 Use the extracted folder, not the archive. Follow [the extraction steps](../../SETUP.md#extract-the-bundle) first.
 
@@ -10,4 +10,4 @@ Use the extracted folder, not the archive. Follow [the extraction steps](../../S
 
 **Quick check:** The edit should still say Thursday, 4 pm, and Room 12. This guide is for the VS Code agent, not GitHub.com chat.
 
-[Official documentation](https://code.visualstudio.com/docs/agent-customization/agent-skills)
+[![Open official documentation for GitHub Copilot in VS Code](../assets/badges/official-guide.svg)](https://code.visualstudio.com/docs/agent-customization/agent-skills)

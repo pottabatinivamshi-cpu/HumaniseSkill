@@ -1,6 +1,6 @@
 # Cline
 
-[Setup index](../../SETUP.md) · [Writing examples](../../EXAMPLES.md)
+[![Setup: All apps](../assets/badges/all-apps.svg)](../../SETUP.md) [![Examples: Before and after](../assets/badges/examples.svg)](../../EXAMPLES.md)
 
 Use the extracted folder, not the archive. Follow [the extraction steps](../../SETUP.md#extract-the-bundle) first.
 
@@ -10,4 +10,4 @@ Use the extracted folder, not the archive. Follow [the extraction steps](../../S
 
 **Quick check:** The edit should still say Thursday, 4 pm, and Room 12. Check the active workspace if it is not discovered. The user-wide alternative is `~/.cline/skills/human/`.
 
-[Official documentation](https://docs.cline.bot/customization/skills)
+[![Open official documentation for Cline](../assets/badges/official-guide.svg)](https://docs.cline.bot/customization/skills)

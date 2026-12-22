@@ -1,6 +1,6 @@
 # ChatGPT
 
-[Setup index](../../SETUP.md) · [Writing examples](../../EXAMPLES.md)
+[![Setup: All apps](../assets/badges/all-apps.svg)](../../SETUP.md) [![Examples: Before and after](../assets/badges/examples.svg)](../../EXAMPLES.md)
 
 Use this route if your ChatGPT workspace has standalone Skills and allows uploads.
 
@@ -10,4 +10,4 @@ Use this route if your ChatGPT workspace has standalone Skills and allows upload
 
 If Skills or the upload control is missing, check workspace availability and permissions, or use the [copy-and-paste version](prompt-only.md). Don't publish the skill to the workspace just to use it yourself.
 
-[Official documentation](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+[![Open official documentation for ChatGPT](../assets/badges/official-guide.svg)](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)

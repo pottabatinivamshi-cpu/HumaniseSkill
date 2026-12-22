@@ -1,6 +1,6 @@
 # Gemini CLI
 
-[Setup index](../../SETUP.md) · [Writing examples](../../EXAMPLES.md)
+[![Setup: All apps](../assets/badges/all-apps.svg)](../../SETUP.md) [![Examples: Before and after](../assets/badges/examples.svg)](../../EXAMPLES.md)
 
 Use the extracted folder, not the archive. Follow [the extraction steps](../../SETUP.md#extract-the-bundle) first.
 
@@ -10,4 +10,4 @@ Use the extracted folder, not the archive. Follow [the extraction steps](../../S
 
 **Quick check:** The edit should still say Thursday, 4 pm, and Room 12. For the Gemini web app, which is a separate surface, use [the Gem instructions](prompt-only.md#gemini-web).
 
-[Official documentation](https://geminicli.com/docs/cli/skills/)
+[![Open official documentation for Gemini CLI](../assets/badges/official-guide.svg)](https://geminicli.com/docs/cli/skills/)

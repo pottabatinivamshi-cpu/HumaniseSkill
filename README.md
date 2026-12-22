@@ -2,6 +2,8 @@
 
 **Make the draft sound like you. Keep the facts intact.**
 
+[![Download human.skill](docs/assets/badges/download.svg)](human.skill) [![Setup: Choose your app](docs/assets/badges/choose-app.svg)](SETUP.md) [![Examples: Before and after](docs/assets/badges/examples.svg)](EXAMPLES.md) [![Any chat: Copy a prompt](docs/assets/badges/copy-prompt.svg)](docs/setup/prompt-only.md)
+
 `human` is a writing skill for revising drafts or writing from a brief. It cuts vague praise and stock phrasing, uses concrete details you supply, and matches the voice of your draft.
 
 ## Start in a minute

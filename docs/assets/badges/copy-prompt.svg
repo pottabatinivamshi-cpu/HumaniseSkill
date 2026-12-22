@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="28" viewBox="0 0 211 28" role="img" aria-label="ANY CHAT: COPY A PROMPT">
+  <rect width="86" height="28" fill="#29261f"/>
+  <rect x="86" width="125" height="28" fill="#f7f2ea"/>
+  <g font-family="Verdana, DejaVu Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="1.25" text-anchor="middle">
+    <text x="43" y="18" fill="#ffffff">ANY CHAT</text>
+    <text x="148.5" y="18" fill="#242019">COPY A PROMPT</text>
+  </g>
+</svg>

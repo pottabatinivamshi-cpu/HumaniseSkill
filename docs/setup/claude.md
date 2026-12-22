@@ -1,6 +1,6 @@
 # Claude chat and Cowork
 
-[Setup index](../../SETUP.md) · [Writing examples](../../EXAMPLES.md)
+[![Setup: All apps](../assets/badges/all-apps.svg)](../../SETUP.md) [![Examples: Before and after](../assets/badges/examples.svg)](../../EXAMPLES.md)
 
 1. Download [`human.skill`](../../human.skill). Make a copy named `human.zip` without changing its contents. It already contains the `human/` folder, so don't wrap it in a second ZIP.
 2. In Claude, use the route that matches your sidebar: **Plugins → Add → Upload plugin**, or **Customize → Skills → + → Create skill → Upload a skill**. Select `human.zip`. Look for it under **Your plugins** or your personal Skills list, and enable it if it is off.
@@ -8,4 +8,4 @@
 
 If upload is not available, check whether file creation and code execution are enabled and whether your organization allows custom skills. Otherwise use the [copy-and-paste version](prompt-only.md).
 
-[Official documentation](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+[![Open official documentation for Claude chat and Cowork](../assets/badges/official-guide.svg)](https://support.claude.com/en/articles/12512180-use-skills-in-claude)

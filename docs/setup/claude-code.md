@@ -1,6 +1,6 @@
 # Claude Code
 
-[Setup index](../../SETUP.md) · [Writing examples](../../EXAMPLES.md)
+[![Setup: All apps](../assets/badges/all-apps.svg)](../../SETUP.md) [![Examples: Before and after](../assets/badges/examples.svg)](../../EXAMPLES.md)
 
 Use the extracted folder, not the archive. Follow [the extraction steps](../../SETUP.md#extract-the-bundle) first.
 
@@ -10,4 +10,4 @@ Use the extracted folder, not the archive. Follow [the extraction steps](../../S
 
 **Quick check:** The edit should still say Thursday, 4 pm, and Room 12. To make the skill available across local projects, use `~/.claude/skills/human/` instead. If you already imported it in Claude chat, check for a synced copy before installing a duplicate.
 
-[Official documentation](https://code.claude.com/docs/en/skills)
+[![Open official documentation for Claude Code](../assets/badges/official-guide.svg)](https://code.claude.com/docs/en/skills)
